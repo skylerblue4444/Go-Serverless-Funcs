@@ -1,0 +1,1 @@
+module go-serverless-funcs\n\ngo 1.21\n
